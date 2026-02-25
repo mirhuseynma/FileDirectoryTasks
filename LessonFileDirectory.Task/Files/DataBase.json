@@ -1,0 +1,17 @@
+[
+  {
+    "Id": 1,
+    "Name": "miri",
+    "Salary": 345
+  },
+  {
+    "Id": 2,
+    "Name": "miri",
+    "Salary": 566
+  },
+  {
+    "Id": 3,
+    "Name": "arko",
+    "Salary": 345
+  }
+]
