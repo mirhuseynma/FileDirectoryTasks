@@ -1,17 +1,12 @@
 [
   {
     "Id": 1,
-    "Name": "miri",
-    "Salary": 345
-  },
-  {
-    "Id": 2,
-    "Name": "miri",
-    "Salary": 566
+    "Name": "mimi",
+    "Salary": 434
   },
   {
     "Id": 3,
-    "Name": "arko",
-    "Salary": 345
+    "Name": "nkjnkn",
+    "Salary": 4545
   }
 ]

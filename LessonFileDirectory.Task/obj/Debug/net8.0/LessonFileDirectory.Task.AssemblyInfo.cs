@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LessonFileDirectory.Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9925238cd95768db107dc9e8765fd8f935ca4a4d")]
 [assembly: System.Reflection.AssemblyProductAttribute("LessonFileDirectory.Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LessonFileDirectory.Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
